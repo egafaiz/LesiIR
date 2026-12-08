@@ -1,0 +1,68 @@
+{
+ "ham_kelas": {
+  "akiec": {
+   "nama": "Keratosis aktinik / karsinoma intraepitelial",
+   "n": 327
+  },
+  "bcc": {
+   "nama": "Karsinoma sel basal",
+   "n": 514
+  },
+  "bkl": {
+   "nama": "Keratosis jinak",
+   "n": 1099
+  },
+  "df": {
+   "nama": "Dermatofibroma",
+   "n": 115
+  },
+  "mel": {
+   "nama": "Melanoma",
+   "n": 1113
+  },
+  "nv": {
+   "nama": "Nevus melanositik",
+   "n": 6705
+  },
+  "vasc": {
+   "nama": "Lesi vaskular",
+   "n": 142
+  }
+ },
+ "pad_kelas": {
+  "akiec": {
+   "kode": "ACK",
+   "nama": "Keratosis aktinik",
+   "n": 730
+  },
+  "bcc": {
+   "kode": "BCC",
+   "nama": "Karsinoma sel basal",
+   "n": 845
+  },
+  "bkl": {
+   "kode": "SEK",
+   "nama": "Keratosis seboroik",
+   "n": 235
+  },
+  "mel": {
+   "kode": "MEL",
+   "nama": "Melanoma",
+   "n": 52
+  },
+  "nv": {
+   "kode": "NEV",
+   "nama": "Nevus",
+   "n": 244
+  }
+ },
+ "pad_scc_dikeluarkan": 192,
+ "citra_per_lesi": {
+  "1": 5514,
+  "2": 1423,
+  "3": 490,
+  "4": 34,
+  "5": 5,
+  "6": 4
+ }
+}

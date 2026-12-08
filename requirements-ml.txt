@@ -1,0 +1,3 @@
+# Opsional: ekstraktor DINOv2 (belum diuji pada dashboard ini)
+-r requirements.txt
+torch>=2.1
