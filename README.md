@@ -43,7 +43,7 @@ Uji: `pip install pytest && pytest tests` (dari folder `code/`)
 - Ubin contoh di `code/assets/demo/` berasal dari kedua dataset, hanya untuk demo non-komersial. Periksa lisensi asli sebelum memakai ulang.
 
 ## Penulis
-Muhammad Ega Faiz Fadlillah, Ahmad Rifky Perdana, Hilmi Haidar Anwar.
+Muhammad Ega Faiz Fadlillah, Ahmad Rifky Perdana, Hilmi Haidar Anwar, dan Agus Eko Minarno (co-author).
 
 ## Capsule CodeOcean
 Repositori ini dapat diimpor ke CodeOcean lewat **Import from Git** (URL: `https://github.com/egafaiz/LesiIR`).

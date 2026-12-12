@@ -26,6 +26,6 @@ with st.sidebar:
 pg = st.navigation(pages)
 with st.sidebar:
     st.divider()
-    st.caption("Muhammad Ega Faiz Fadlillah · Ahmad Rifky Perdana · Hilmi Haidar Anwar")
+    st.caption("Muhammad Ega Faiz Fadlillah · Ahmad Rifky Perdana · Hilmi Haidar Anwar · Agus Eko Minarno")
     st.caption("Universitas Muhammadiyah Malang")
 pg.run()
