@@ -20,9 +20,9 @@ import pandas as pd
 from core import retrieval as R
 from core.config import MODEL_COLOR, MODEL_ORDER
 
-OUT = Path("/results") if Path("/results").is_dir() else ROOT / "results"
+OUT = Path("/results") if Path("/results").is_dir() else ROOT.parent / "results"
 OUT.mkdir(parents=True, exist_ok=True)
-D = ROOT / "data"
+D = ROOT / "data" if (ROOT / "data").is_dir() else ROOT.parent / "data"
 
 
 def tabel():

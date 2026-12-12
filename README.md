@@ -20,18 +20,19 @@ pencarian kasus lesi kulit yang mirip pada HAM10000 (dermoskopi) dengan kueri li
 
 ## Menjalankan
 ```bash
+cd code
 pip install -r requirements.txt
 streamlit run app.py
 ```
-Uji: `pip install pytest && pytest tests`
+Uji: `pip install pytest && pytest tests` (dari folder `code/`)
 
 ## Deploy ke Streamlit Community Cloud
 1. Buka https://share.streamlit.io lalu **New app**.
-2. Repositori `egafaiz/LesiIR`, cabang `main`, berkas utama `app.py`.
+2. Repositori `egafaiz/LesiIR`, cabang `main`, berkas utama `code/app.py`.
 3. Deploy. Dependensi dibaca dari `requirements.txt`.
 
 ## Sumber angka dan batasan
-- Semua angka pada halaman hasil dibaca dari berkas di `data/` (keluaran eksperimen laporan). Tidak ada angka yang dikarang.
+- Semua angka pada halaman hasil dibaca dari berkas di `data/` (tingkat atas repo) (keluaran eksperimen laporan). Tidak ada angka yang dikarang.
 - Simulasi kebocoran di halaman *Kebocoran lesi* adalah **perhitungan analitik**, bukan hasil eksperimen, dan diberi label demikian.
 - **Demo pencarian** memakai 42 ubin galeri dan fitur buatan tangan (M1). Ini ilustrasi, **bukan reproduksi** hasil laporan.
 - Ekstraktor DINOv2 opsional (`requirements-ml.txt`, butuh PyTorch dan mengunduh bobot dari `facebookresearch/dinov2`). Jalur ini **belum diuji** pada dashboard ini.
@@ -39,14 +40,15 @@ Uji: `pip install pytest && pytest tests`
 ## Data dan lisensi
 - HAM10000: Tschandl dkk., 2018 (CC BY-NC 4.0).
 - PAD-UFES-20: Pacheco dkk., 2020 (CC BY 4.0).
-- Ubin contoh di `assets/demo/` berasal dari kedua dataset, hanya untuk demo non-komersial. Periksa lisensi asli sebelum memakai ulang.
+- Ubin contoh di `code/assets/demo/` berasal dari kedua dataset, hanya untuk demo non-komersial. Periksa lisensi asli sebelum memakai ulang.
 
 ## Penulis
 Muhammad Ega Faiz Fadlillah, Ahmad Rifky Perdana, Hilmi Haidar Anwar.
 
 ## Capsule CodeOcean
 Repositori ini dapat diimpor ke CodeOcean lewat **Import from Git** (URL: `https://github.com/egafaiz/LesiIR`).
-- Titik masuk: berkas `run` (menjalankan uji, lalu `scripts/export_results.py`).
+- Struktur capsule: `code/` (kode dan `run`), `data/` (hasil eksperimen), keluaran ke `/results`.
+- Titik masuk: `code/run` (menjalankan uji, lalu `scripts/export_results.py`).
 - Keluaran di `/results`: tabel CSV hasil S1, S2/S3, S4, grafik mAP, dan metrik demo mini.
-- Environment: Python 3.10+, paket dari `requirements-codeocean.txt`.
+- Environment: Python 3.10+, paket dari `code/requirements-codeocean.txt`.
 - Capsule menyajikan hasil sebagai berkas. Dashboard interaktif dijalankan lewat Streamlit (`streamlit run app.py`).

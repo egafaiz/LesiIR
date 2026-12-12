@@ -9,7 +9,7 @@ import pandas as pd
 import streamlit as st
 
 ROOT = Path(__file__).resolve().parent.parent
-DATA = ROOT / "data"
+DATA = ROOT / "data" if (ROOT / "data").is_dir() else ROOT.parent / "data"
 ASSETS = ROOT / "assets"
 
 
