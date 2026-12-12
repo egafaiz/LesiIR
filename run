@@ -1,0 +1,6 @@
+#!/usr/bin/env bash
+# Titik masuk capsule CodeOcean: uji, lalu ekspor hasil ke /results.
+set -ex
+cd "$(dirname "$0")"
+python -m pytest -q tests
+python scripts/export_results.py

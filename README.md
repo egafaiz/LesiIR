@@ -43,3 +43,10 @@ Uji: `pip install pytest && pytest tests`
 
 ## Penulis
 Muhammad Ega Faiz Fadlillah, Ahmad Rifky Perdana, Hilmi Haidar Anwar.
+
+## Capsule CodeOcean
+Repositori ini dapat diimpor ke CodeOcean lewat **Import from Git** (URL: `https://github.com/egafaiz/LesiIR`).
+- Titik masuk: berkas `run` (menjalankan uji, lalu `scripts/export_results.py`).
+- Keluaran di `/results`: tabel CSV hasil S1, S2/S3, S4, grafik mAP, dan metrik demo mini.
+- Environment: Python 3.10+, paket dari `requirements-codeocean.txt`.
+- Capsule menyajikan hasil sebagai berkas. Dashboard interaktif dijalankan lewat Streamlit (`streamlit run app.py`).
