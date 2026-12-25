@@ -1,11 +1,13 @@
 import streamlit as st
 
 from core import ui
+from core.data import ASSETS as D_ASSETS
 from views import ablasi, bandingkan, beranda, data_protokol, demo, hasil, kebocoran, lintas, metodologi, referensi
 
 st.set_page_config(page_title="LesiIR · Temu Kembali Citra Lesi Kulit", page_icon="🔬", layout="wide",
-                   initial_sidebar_state="expanded")
+                   initial_sidebar_state="collapsed")
 ui.setup()
+st.logo(str(D_ASSETS / "logo.svg"), size="large")
 
 pages = {
     "Ringkasan": [st.Page(beranda.render, title="Beranda", icon=":material/home:", default=True),
@@ -19,13 +21,6 @@ pages = {
     "Referensi": [st.Page(metodologi.render, title="Metodologi", icon=":material/menu_book:", url_path="metodologi"),
                   st.Page(referensi.render, title="Referensi dan unduhan", icon=":material/download:", url_path="referensi")],
 }
-with st.sidebar:
-    st.markdown("### LesiIR")
-    st.caption("Temu kembali citra lesi kulit")
-    st.divider()
-pg = st.navigation(pages)
-with st.sidebar:
-    st.divider()
-    st.caption("Muhammad Ega Faiz Fadlillah · Ahmad Rifky Perdana · Hilmi Haidar Anwar · Agus Eko Minarno")
-    st.caption("Universitas Muhammadiyah Malang")
+ui.PAGE_REGISTRY = {p.title: p for sec in pages.values() for p in sec}
+pg = st.navigation(pages, position="top")
 pg.run()

@@ -3,14 +3,22 @@
 APP_TITLE = "LesiIR · Temu Kembali Citra Lesi Kulit"
 
 # Palet (konsisten dengan grafik laporan)
-NAVY = "#10263A"
-INK = "#10263A"
-MUTED = "#4D5C6A"
-LINE = "#D9D3C5"
-PAPER = "#F7F5F0"
-SAND = "#ECE8DF"
+NAVY = "#2B1B4E"
+INK = "#2E2A47"
+MUTED = "#5E5A78"
+LINE = "#D9D5E8"
+PAPER = "#FFFFFF"
+SAND = "#EEF4FF"
 ORANGE = "#B8501C"
-BLUE = "#1F6FA3"
+BLUE = "#2F6FB8"
+GREEN = "#4C9A2A"
+PURPLE = "#8A4FD3"
+YELLOW = "#F5C242"
+# Warna pita latar halaman
+SKY = "#E2F0FE"
+MINT = "#E4F5DC"
+CREAM = "#FFF1CF"
+LAV = "#EFE6FB"
 
 MODEL_ORDER = ["M1", "M2", "M3", "USULAN", "PEMB"]
 MODEL_NAME = {
