@@ -5,7 +5,6 @@ lembut, tab segmen, dan hero berisi contoh pencarian sungguhan dari galeri mini 
 """
 from __future__ import annotations
 
-import base64
 import html
 import json
 from urllib.parse import quote
@@ -45,11 +44,6 @@ def _lens() -> str:
            '<circle cx="240" cy="120" r="9" fill="#FFC857" fill-opacity=".9"/><circle cx="120" cy="40" r="5" fill="#fff" fill-opacity=".25"/>'
            '</svg>')
     return _svg_uri(svg)
-
-
-def _b64(path) -> str:
-    with open(path, "rb") as f:
-        return "data:image/jpeg;base64," + base64.b64encode(f.read()).decode()
 
 
 CSS = f"""
@@ -234,16 +228,11 @@ def chart(fig: go.Figure, key: str | None = None, height: int | None = None) -> 
 # ---------- Komponen ----------
 @st.cache_data(show_spinner=False)
 def _hero_data() -> dict | None:
-    """Contoh pencarian nyata (assets/hero, dibuat oleh scripts/make_hero.py)."""
-    d = ASSETS / "hero"
+    """Contoh pencarian nyata: assets/hero/hero.json, dibuat oleh scripts/make_hero.py."""
     try:
-        meta = json.loads((d / "hero.json").read_text())
-        meta["q_src"] = _b64(d / meta["kueri"]["file"])
-        for r in meta["hasil"]:
-            r["src"] = _b64(d / r["file"])
-    except (OSError, KeyError, ValueError):
+        return json.loads((ASSETS / "hero" / "hero.json").read_text())
+    except (OSError, ValueError):
         return None
-    return meta
 
 
 def _collage() -> str:
@@ -260,7 +249,7 @@ def _collage() -> str:
     n_ok = sum(r["sama"] for r in m["hasil"])
     return ('<div class="rv"><div class="rv-head"><span class="t">Contoh pencarian</span>'
             '<span class="n">galeri mini demo · 42 foto</span></div><div class="rv-body">'
-            f'<div><div class="tile q"><img src="{m["q_src"]}" alt="Foto yang dicari"><span class="tag">{html.escape(q["kelas"])}</span></div>'
+            f'<div><div class="tile q"><img src="{q["src"]}" alt="Foto yang dicari"><span class="tag">{html.escape(q["kelas"])}</span></div>'
             '<div class="rv-cap">Foto yang dicari</div></div><div class="rv-arrow">→</div>'
             f'<div class="rv-res">{"".join(tiles)}</div></div>'
             f'<div class="rv-foot"><b>{n_ok} dari {len(m["hasil"])}</b> hasil teratas sekelas dengan foto yang dicari. '
