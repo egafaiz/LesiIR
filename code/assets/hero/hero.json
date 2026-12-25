@@ -1,0 +1,33 @@
+{
+ "kueri": {
+  "file": "q.jpg",
+  "kelas": "mel",
+  "nama": "mel_1.jpg"
+ },
+ "hasil": [
+  {
+   "file": "r1.jpg",
+   "kelas": "akiec",
+   "cos": 0.81,
+   "sama": false
+  },
+  {
+   "file": "r2.jpg",
+   "kelas": "mel",
+   "cos": 0.79,
+   "sama": true
+  },
+  {
+   "file": "r3.jpg",
+   "kelas": "mel",
+   "cos": 0.71,
+   "sama": true
+  },
+  {
+   "file": "r4.jpg",
+   "kelas": "bcc",
+   "cos": 0.64,
+   "sama": false
+  }
+ ]
+}

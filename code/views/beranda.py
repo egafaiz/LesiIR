@@ -13,13 +13,6 @@ def render():
             "Dashboard ini merangkum eksperimen temu kembali citra pada HAM10000 (dermoskopi) dan PAD-UFES-20 "
             "(foto ponsel): lima model fitur, empat skenario, dan protokol pembagian per lesi.")
 
-    if ui.PAGE_REGISTRY:  # kosong saat halaman diuji tanpa app.py
-        with st.container(key="cta"):
-            c1, c2, _ = st.columns([1.35, 1.1, 3])
-            c1.page_link(ui.PAGE_REGISTRY["Demo pencarian"], label="Coba demo pencarian", icon=":material/image_search:")
-            c2.page_link(ui.PAGE_REGISTRY["Hasil utama"], label="Lihat hasil", icon=":material/bar_chart:")
-        st.write("")
-
     ui.kpi_row([
         (D.fmt(m["n_ham"], 0), "citra HAM10000", f'{D.fmt(m["n_lesi_ham"], 0)} lesi, 7 kelas'),
         (D.fmt(m["n_pad_5kelas"], 0), "foto PAD-UFES-20", f'{D.fmt(m["n_pasien_pad"], 0)} pasien, 5 kelas bersama', True),

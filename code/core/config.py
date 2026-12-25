@@ -2,23 +2,23 @@
 
 APP_TITLE = "LesiIR · Temu Kembali Citra Lesi Kulit"
 
-# Palet (konsisten dengan grafik laporan)
-NAVY = "#2B1B4E"
-INK = "#2E2A47"
-MUTED = "#5E5A78"
-LINE = "#D9D5E8"
+# Palet "Segar": teal dalam, aksen koral, latar tinted. Warna model di bawah tetap (ramah buta warna).
+NAVY = "#0E4A5A"
+INK = "#12263A"
+MUTED = "#51677A"
+LINE = "#DCE9EE"
 PAPER = "#FFFFFF"
-SAND = "#EEF4FF"
-ORANGE = "#B8501C"
-BLUE = "#2F6FB8"
-GREEN = "#4C9A2A"
-PURPLE = "#8A4FD3"
-YELLOW = "#F5C242"
-# Warna pita latar halaman
-SKY = "#E2F0FE"
-MINT = "#E4F5DC"
-CREAM = "#FFF1CF"
-LAV = "#EFE6FB"
+SAND = "#F0F8F8"
+ORANGE = "#D9512C"   # koral: aksen dan tombol utama
+BLUE = "#0E7C86"     # teal
+GREEN = "#2F9E6B"
+PURPLE = "#4F5DD6"
+YELLOW = "#FFC857"
+# Warna tint kartu dan latar
+SKY = "#E6F6F5"
+MINT = "#EAF8F0"
+CREAM = "#FFF4DF"
+LAV = "#EEF0FF"
 
 MODEL_ORDER = ["M1", "M2", "M3", "USULAN", "PEMB"]
 MODEL_NAME = {
