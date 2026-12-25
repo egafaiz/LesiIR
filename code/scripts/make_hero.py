@@ -28,10 +28,10 @@ for qf in sorted(glob.glob(f"{DEMO}/pad/*.jpg")):
 (_, qf, qy, top, cos) = best
 import base64, io
 def thumb(src):
-    """Kotak 112 px, JPEG kecil, disimpan sebagai data URI di hero.json (satu berkas teks)."""
+    """Kotak 72 px, JPEG kecil, disimpan sebagai data URI di hero.json (satu berkas teks)."""
     im = Image.open(src).convert("RGB"); w, h = im.size; s = min(w, h)
-    im = im.crop(((w - s) // 2, (h - s) // 2, (w - s) // 2 + s, (h - s) // 2 + s)).resize((112, 112))
-    buf = io.BytesIO(); im.save(buf, "JPEG", quality=55)
+    im = im.crop(((w - s) // 2, (h - s) // 2, (w - s) // 2 + s, (h - s) // 2 + s)).resize((72, 72))
+    buf = io.BytesIO(); im.save(buf, "JPEG", quality=40)
     return "data:image/jpeg;base64," + base64.b64encode(buf.getvalue()).decode()
 items = [{"src": thumb(gf[i]), "kelas": gy[i], "cos": round(float(cos[0, i]), 2), "sama": gy[i] == qy} for i in top]
 os.makedirs(OUT, exist_ok=True)
